@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f6f1">
+    <meta name="description" content="Your FitFusion fitness dashboard with a BMI calculator, general nutrition tips, and exercise ideas.">
+    <title>Your dashboard — FitFusion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/pages.css">
+    <script src="JS/app.js" defer></script>
+</head>
+<body class="dashboard-page" data-page="dashboard">
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="FitFusion home">
+            <span class="brand-mark" aria-hidden="true">F</span>
+            <span>fitfusion<span class="brand-period">.</span></span>
+        </a>
+        <nav class="site-nav dashboard-tabs" role="tablist" aria-label="Dashboard sections">
+            <a id="tab-bmi" role="tab" aria-controls="bmi-section" href="#bmi-section">BMI</a>
+            <a id="tab-nutrition" role="tab" aria-controls="food-section" href="#food-section">Nutrition</a>
+            <a id="tab-exercise" role="tab" aria-controls="exercise-section" href="#exercise-section">Exercise</a>
+        </nav>
+        <a class="header-cta" href="signup.html">Edit profile <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main class="dashboard-main">
+        <section class="dashboard-welcome">
+            <div>
+                <p class="eyebrow"><span class="eyebrow-dot"></span> YOUR FITFUSION DASHBOARD</p>
+                <h1>Welcome, <span id="welcome-name">there</span>.</h1>
+                <p id="welcome-summary">A few ideas to help you keep moving at your pace.</p>
+            </div>
+            <div class="profile-summary">
+                <span class="summary-label">YOUR FOCUS</span>
+                <strong id="summary-goal">Your fitness goal</strong>
+                <span id="summary-details"></span>
+            </div>
+        </section>
+
+        <section class="dashboard-section bmi-section" id="bmi-section" role="tabpanel" aria-labelledby="tab-bmi">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">KNOW THE NUMBER, KEEP THE CONTEXT</p>
+                    <h2>Your BMI calculator</h2>
+                </div>
+                <p class="section-heading-copy">An estimate using your height and weight. It’s one measure—not a full picture of health.</p>
+            </div>
+            <div class="bmi-layout">
+                <article class="bmi-result-card">
+                    <div class="bmi-result-top">
+                        <div>
+                            <span class="summary-label">BODY MASS INDEX</span>
+                            <div class="bmi-value-wrap">
+                                <div class="bmi-result-value" id="bmi-value">—</div>
+                                <span class="bmi-unit">kg/m²</span>
+                            </div>
+                            <p id="bmi-category" class="bmi-category not-classified">Not calculated yet</p>
+                        </div>
+                        <span class="bmi-spark" aria-hidden="true">✳</span>
+                    </div>
+                    <p class="bmi-result-note" id="bmi-note">Review or update your height and weight, then choose Calculate BMI when you want to see an estimate.</p>
+                    <p class="bmi-reference" id="bmi-reference"></p>
+                    <form id="bmi-form" class="bmi-form">
+                        <div class="bmi-inputs">
+                            <div class="field">
+                                <label for="bmi-height">Height (cm)</label>
+                                <input id="bmi-height" name="height" type="number" min="80" max="250" step="0.1" required>
+                            </div>
+                            <div class="field">
+                                <label for="bmi-weight">Weight (kg)</label>
+                                <input id="bmi-weight" name="weight" type="number" min="20" max="400" step="0.1" required>
+                            </div>
+                        </div>
+                        <button class="primary-button" type="submit">Calculate BMI <span aria-hidden="true">→</span></button>
+                    </form>
+                    <p class="bmi-formula">BMI = weight (kg) ÷ height (m)²</p>
+                </article>
+                <aside class="bmi-context">
+                    <h3>How to read this</h3>
+                    <p>For adults aged 20 and over, common screening ranges are:</p>
+                    <ul class="range-list">
+                        <li><span>Below 18.5</span><strong>Underweight range</strong></li>
+                        <li><span>18.5–24.9</span><strong>Healthy weight range</strong></li>
+                        <li><span>25.0–29.9</span><strong>Overweight range</strong></li>
+                        <li><span>30.0–34.9</span><strong>Obesity class 1 range</strong></li>
+                        <li><span>35.0–39.9</span><strong>Obesity class 2 range</strong></li>
+                        <li><span>40.0 and above</span><strong>Obesity class 3 range</strong></li>
+                    </ul>
+                    <p class="context-footnote">These are screening categories, not diagnoses. For ages 2–19, BMI needs age- and sex-specific percentiles; this calculator does not estimate those. BMI also does not account for muscle, body composition, pregnancy, or individual health history.</p>
+                </aside>
+            </div>
+        </section>
+
+        <section class="dashboard-section food-section" id="food-section" role="tabpanel" aria-labelledby="tab-nutrition" hidden>
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">EVERYDAY NOURISHMENT</p>
+                    <h2>Nutrition for healthy living</h2>
+                </div>
+                <p class="section-heading-copy">General education, not a prescribed diet. BMI alone cannot determine your nutrient or calorie needs.</p>
+            </div>
+            <div class="nutrition-basics">
+                <article class="nutrition-principles">
+                    <p class="eyebrow">WHAT YOUR BODY NEEDS</p>
+                    <h3>A balanced mix, over time</h3>
+                    <p>Your body uses carbohydrates, protein, and fats for energy and essential functions. Fiber, water, vitamins, and minerals also support digestion, hydration, bones, blood, and other body processes. No single food supplies everything.</p>
+                </article>
+                <article class="nutrition-principles">
+                    <p class="eyebrow">VITAMINS & MINERALS</p>
+                    <h3>Variety helps cover the basics</h3>
+                    <p>Different vitamins and minerals have different roles—for example, vitamin D helps the body use calcium for bones, vitamin C supports normal tissue maintenance, and B vitamins take part in normal energy metabolism. A varied diet can include vegetables, fruit, whole grains, beans, nuts, and suitable protein foods. Supplements are not automatically needed.</p>
+                </article>
+            </div>
+            <div class="macro-panel" id="macro-panel">
+                <div class="macro-heading">
+                    <div>
+                        <p class="eyebrow">GENERAL ADULT REFERENCE</p>
+                        <h3>Macronutrient ranges</h3>
+                    </div>
+                    <p>Broad population ranges for adults 19+. They are not personalized targets and do not determine exact grams without individual energy needs.</p>
+                </div>
+                <div class="macro-grid">
+                    <article class="macro-card"><span>CARBOHYDRATE</span><strong>45–65%</strong><p>of daily energy</p></article>
+                    <article class="macro-card"><span>PROTEIN</span><strong>10–35%</strong><p>of daily energy</p></article>
+                    <article class="macro-card"><span>FAT</span><strong>20–35%</strong><p>of daily energy</p></article>
+                </div>
+                <p class="macro-caveat">These ranges are not appropriate for everyone. Needs vary with age, activity, pregnancy, health conditions, and other factors. Children and teens have different needs; ask a registered dietitian or healthcare professional for personal advice.</p>
+            </div>
+            <section class="meal-calculator" aria-labelledby="meal-calculator-title">
+                <div class="macro-heading">
+                    <div>
+                        <p class="eyebrow">OPTIONAL FOOD ESTIMATE</p>
+                        <h3 id="meal-calculator-title">Estimate a meal</h3>
+                    </div>
+                    <p>Add ingredients by weight to get a rough total. This uses a small offline food list, not a full nutrition database.</p>
+                </div>
+                <form id="food-form" class="food-form">
+                    <div class="field">
+                        <label for="food-item">Ingredient</label>
+                        <input id="food-item" name="food" list="food-options" placeholder="Choose a listed ingredient" autocomplete="off" required>
+                        <datalist id="food-options"></datalist>
+                    </div>
+                    <div class="field">
+                        <label for="food-grams">Amount (grams)</label>
+                        <input id="food-grams" name="grams" type="number" min="1" max="2000" step="1" placeholder="100" required>
+                    </div>
+                    <button class="secondary-button" type="submit">Add ingredient</button>
+                </form>
+                <p id="food-error" class="form-error" role="alert" hidden></p>
+                <ul id="meal-items" class="meal-items" aria-live="polite"></ul>
+                <div class="meal-totals" aria-live="polite">
+                    <div><span>Energy</span><strong id="meal-energy">0 kcal</strong></div>
+                    <div><span>Protein</span><strong id="meal-protein">0 g</strong></div>
+                    <div><span>Carbs</span><strong id="meal-carbs">0 g</strong></div>
+                    <div><span>Fat</span><strong id="meal-fat">0 g</strong></div>
+                    <div><span>Fiber</span><strong id="meal-fiber">0 g</strong></div>
+                </div>
+                <div class="meal-footer">
+                    <p>Approximate values per typical food entry; actual nutrition varies by brand, recipe, preparation, and measurement.</p>
+                    <button id="clear-meal" class="text-button" type="button">Clear ingredients</button>
+                </div>
+            </section>
+            <div class="balanced-plate">
+                <div>
+                    <p class="eyebrow">A SIMPLE BALANCED-PLATE IDEA</p>
+                    <h3>Build variety into meals</h3>
+                </div>
+                <div class="plate-parts">
+                    <p><strong>½ plate</strong><br>Vegetables & fruit</p>
+                    <p><strong>¼ plate</strong><br>Whole grains or starchy foods</p>
+                    <p><strong>¼ plate</strong><br>Protein-rich foods</p>
+                </div>
+            </div>
+            <div class="food-grid">
+                <article class="food-card"><span class="food-icon" aria-hidden="true">01</span><div><h3>Drink to thirst</h3><p>Keep water available and drink regularly. Fluid needs vary with weather, activity, and health.</p></div></article>
+                <article class="food-card"><span class="food-icon" aria-hidden="true">02</span><div><h3>Choose useful variety</h3><p>Beans, lentils, eggs, dairy or fortified alternatives, nuts, fish, tofu, grains, fruit, and vegetables all offer different nutrients.</p></div></article>
+                <article class="food-card"><span class="food-icon" aria-hidden="true">03</span><div><h3>Keep it sustainable</h3><p>Regular meals and flexible choices are more useful than rigid rules. No single food determines health.</p></div></article>
+            </div>
+            <p class="nutrition-note">If you have specific dietary needs, a medical condition, or concerns about eating or weight, speak with a registered dietitian or healthcare professional.</p>
+        </section>
+
+        <section class="dashboard-section exercise-section" id="exercise-section" role="tabpanel" aria-labelledby="tab-exercise" hidden>
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">MOVEMENT THAT MATCHES YOUR GOAL</p>
+                    <h2>Exercise ideas for you</h2>
+                </div>
+                <span class="schedule-pill" id="schedule-pill"></span>
+            </div>
+            <p class="exercise-intro" id="exercise-intro"></p>
+            <p class="exercise-duration-guidance">Start with a comfortable 10–20 minutes and build up gradually if it feels good. You can shorten, pause, or skip any movement.</p>
+            <div class="exercise-grid" id="exercise-list"></div>
+            <p class="exercise-note">Begin at a comfortable level, warm up, and rest as needed. Stop if you feel pain, dizziness, or unusual shortness of breath. Check with a healthcare professional before starting if you have health concerns.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">F</span><span>fitfusion<span class="brand-period">.</span></span></a>
+        <p>Find your pace. Keep your progress.</p>
+        <a class="footer-reset" id="reset-profile" href="signup.html">Switch profile</a>
+    </footer>
+</body>
+</html>

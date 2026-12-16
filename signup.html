@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f6f1">
+    <meta name="description" content="Set up your FitFusion demo profile and fitness goals.">
+    <title>Create your profile — FitFusion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/pages.css">
+    <script src="JS/app.js" defer></script>
+</head>
+<body class="signup-page" data-page="signup">
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="FitFusion home">
+            <span class="brand-mark" aria-hidden="true">F</span>
+            <span>fitfusion<span class="brand-period">.</span></span>
+        </a>
+        <a class="header-cta" href="index.html"><span aria-hidden="true">←</span> Back home</a>
+    </header>
+
+    <main class="signup-layout">
+        <section class="signup-intro">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> YOUR STARTING POINT</p>
+            <h1>A plan that<br>starts with <span>you.</span></h1>
+            <p>Tell us a little about yourself, choose what you’re working toward, and pick a time of day that suits you.</p>
+            <div class="signup-callout">
+                <span aria-hidden="true">✳</span>
+                <p><strong>Keep it comfortable.</strong><br>Your details stay in this browser in this demo. You can update them any time.</p>
+            </div>
+        </section>
+
+        <section class="signup-card">
+            <div class="card-heading">
+                <div>
+                    <p class="eyebrow">PROFILE SETUP</p>
+                    <h2>Let’s get to know you</h2>
+                </div>
+                <span class="step-indicator">01 <span>/ 01</span></span>
+            </div>
+            <p class="card-description">Your birthday is used to calculate your age. Fields marked required are needed for your plan.</p>
+
+            <form id="profile-form">
+                <div class="field">
+                    <label for="name">Your name</label>
+                    <input id="name" name="name" type="text" autocomplete="name" placeholder="e.g. Alex" maxlength="60" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="field">
+                        <label for="birthday">Birthday</label>
+                        <input id="birthday" name="birthday" type="date" autocomplete="bday" required>
+                    </div>
+                    <div class="field">
+                        <label for="age-display">Your age</label>
+                        <input id="age-display" type="text" placeholder="Calculated from birthday" readonly aria-live="polite">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="field">
+                        <label for="height-unit">Height unit</label>
+                        <select id="height-unit" name="heightUnit" required>
+                            <option value="" selected disabled>Choose a unit</option>
+                            <option value="cm">Centimeters (cm)</option>
+                            <option value="ft">Feet & inches</option>
+                            <option value="in">Inches</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label for="weight">Weight</label>
+                        <div class="unit-input">
+                            <input id="weight" name="weight" type="number" min="20" max="880" step="0.1" placeholder="68" required>
+                            <select id="weight-unit" name="weightUnit" aria-label="Weight unit" required>
+                                <option value="" selected disabled>Choose unit</option>
+                                <option value="kg">kg</option>
+                                <option value="lb">lb</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="field" id="height-cm-field">
+                    <label for="height-cm">Height</label>
+                    <div class="unit-input">
+                        <input id="height-cm" name="heightCm" type="number" min="80" max="250" step="0.1" placeholder="170" required>
+                        <span>cm</span>
+                    </div>
+                </div>
+                <div class="field" id="height-ft-field" hidden>
+                    <label>Height</label>
+                    <div class="form-row">
+                        <div class="unit-input">
+                            <input id="height-ft" name="heightFt" type="number" min="2" max="8" step="1" placeholder="5" aria-label="Height in feet" disabled>
+                            <span>ft</span>
+                        </div>
+                        <div class="unit-input">
+                            <input id="height-in" name="heightIn" type="number" min="0" max="11.9" step="0.1" placeholder="7" aria-label="Additional inches" disabled>
+                            <span>in</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="field" id="height-in-field" hidden>
+                    <label for="height-only-in">Height</label>
+                    <div class="unit-input">
+                        <input id="height-only-in" name="heightInches" type="number" min="31" max="98" step="0.1" placeholder="67" disabled>
+                        <span>in</span>
+                    </div>
+                </div>
+
+                <div class="field">
+                    <label for="goal">What’s your main fitness goal?</label>
+                    <select id="goal" name="goal" required>
+                        <option value="" selected disabled>Choose a goal</option>
+                        <option value="general">Feel fitter & build a habit</option>
+                        <option value="strength">Build strength</option>
+                        <option value="endurance">Improve endurance</option>
+                        <option value="flexibility">Improve flexibility & mobility</option>
+                        <option value="weight">Support weight management</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+                    <div class="field">
+                        <label for="days">Exercise days each week</label>
+                        <select id="days" name="days" required>
+                            <option value="" selected disabled>Choose days</option>
+                            <option value="2">2 days</option>
+                            <option value="3">3 days</option>
+                            <option value="4">4 days</option>
+                            <option value="5">5 days</option>
+                            <option value="6">6 days</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label for="time">Preferred time</label>
+                        <select id="time" name="time" required>
+                            <option value="" selected disabled>Choose a time</option>
+                            <option value="morning">Morning</option>
+                            <option value="evening">Evening</option>
+                            <option value="either">Either works</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="field">
+                    <label for="experience">Your experience</label>
+                    <select id="experience" name="experience" required>
+                        <option value="" selected disabled>Choose your level</option>
+                        <option value="beginner">Beginner</option>
+                        <option value="intermediate">Intermediate</option>
+                        <option value="experienced">Experienced</option>
+                    </select>
+                </div>
+
+                <p class="form-error" id="form-error" role="alert" hidden></p>
+                <button class="primary-button" type="submit">Continue to my dashboard <span aria-hidden="true">→</span></button>
+            </form>
+            <p class="privacy-note"><span aria-hidden="true">▣</span> Demo only: no password, server account, or secure cloud storage.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">F</span><span>fitfusion<span class="brand-period">.</span></span></a>
+        <p>Find your pace. Keep your progress.</p>
+        <span>© 2026 FitFusion</span>
+    </footer>
+</body>
+</html>

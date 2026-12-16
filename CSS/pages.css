@@ -1,0 +1,1293 @@
+.landing-page,
+.signup-page,
+.dashboard-page {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.site-header {
+    height: 76px;
+    padding-right: clamp(20px, 7vw, 100px);
+    padding-left: clamp(20px, 7vw, 100px);
+}
+
+.site-nav {
+    font-size: 13px;
+}
+
+.site-footer {
+    min-height: 76px;
+    padding-right: clamp(20px, 7vw, 100px);
+    padding-left: clamp(20px, 7vw, 100px);
+    font-size: 11px;
+}
+
+.eyebrow {
+    font-size: 10px;
+}
+
+.field label,
+.signup-card .field label {
+    font-size: 12px;
+}
+
+.field input,
+.field select {
+    height: 44px;
+    font-size: 13px;
+}
+
+.primary-button {
+    min-height: 48px;
+    font-size: 13px;
+}
+
+.welcome-hero {
+    min-height: 570px;
+    padding: 64px 12.5%;
+    display: grid;
+    grid-template-columns: 1fr 0.9fr;
+    align-items: center;
+    gap: 7%;
+    background:
+        radial-gradient(ellipse at 2% 94%, rgba(183, 239, 114, 0.2), transparent 36%),
+        var(--cream);
+}
+
+.welcome-copy {
+    max-width: 555px;
+}
+
+.welcome-copy h1,
+.signup-intro h1 {
+    margin-bottom: 20px;
+    font: 800 clamp(52px, 6vw, 78px)/1.04 "Manrope", sans-serif;
+    letter-spacing: -3.8px;
+}
+
+.welcome-copy h1 span,
+.signup-intro h1 span {
+    color: #7aa34f;
+}
+
+.welcome-intro,
+.signup-intro > p:not(.eyebrow) {
+    max-width: 460px;
+    margin-bottom: 26px;
+    color: #707970;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.welcome-actions {
+    display: flex;
+    align-items: center;
+    gap: 23px;
+}
+
+.primary-link {
+    min-height: 46px;
+    padding: 0 16px;
+    display: inline-flex;
+    align-items: center;
+    gap: 20px;
+    border-radius: 6px;
+    background: #20291f;
+    color: white;
+    font-size: 12px;
+    font-weight: 700;
+    transition: background 160ms ease, transform 160ms ease;
+}
+
+.primary-link:hover {
+    transform: translateY(-1px);
+    background: #3a4b32;
+}
+
+.primary-link span {
+    color: var(--green);
+    font-size: 17px;
+}
+
+.secondary-link {
+    color: #4c6f38;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.demo-caption {
+    margin: 15px 0 0;
+    color: #8b948a;
+    font-size: 11px;
+}
+
+.welcome-visual {
+    position: relative;
+    min-height: 380px;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    border-radius: 16px;
+    background: #e8efdf;
+}
+
+.visual-orbit {
+    position: absolute;
+    width: 280px;
+    height: 280px;
+    border: 1px solid rgba(89, 120, 63, 0.18);
+    border-radius: 50%;
+}
+
+.orbit-two {
+    width: 205px;
+    height: 205px;
+    border-color: rgba(89, 120, 63, 0.27);
+}
+
+.visual-core {
+    width: 112px;
+    height: 112px;
+    display: grid;
+    place-items: center;
+    border-radius: 34px;
+    background: #b7ef72;
+    box-shadow: 0 18px 40px rgba(83, 117, 52, 0.15);
+    transform: rotate(-8deg);
+}
+
+.visual-core span {
+    color: #354d2b;
+    font-size: 50px;
+}
+
+.visual-word {
+    position: absolute;
+    right: 24px;
+    bottom: 20px;
+    color: rgba(55, 74, 47, 0.16);
+    font: 800 24px/0.95 "Manrope", sans-serif;
+    letter-spacing: -1px;
+    text-align: right;
+}
+
+.visual-note {
+    position: absolute;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 11px 13px;
+    border: 1px solid rgba(40, 50, 39, 0.05);
+    border-radius: 8px;
+    background: #fff;
+    box-shadow: 0 10px 24px rgba(49, 59, 43, 0.07);
+    color: #53614f;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1.45;
+}
+
+.note-top {
+    top: 62px;
+    left: 31px;
+}
+
+.note-icon {
+    width: 25px;
+    height: 25px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #eef5e5;
+    color: #608640;
+    font-size: 14px;
+}
+
+.note-bottom {
+    right: 28px;
+    bottom: 86px;
+}
+
+.note-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #87b74f;
+}
+
+.approach-section {
+    padding: 79px 12.5% 91px;
+    background: #fff;
+}
+
+.section-intro {
+    margin-bottom: 32px;
+}
+
+.section-intro .eyebrow {
+    margin-bottom: 12px;
+}
+
+.section-intro h2,
+.section-heading h2 {
+    margin-bottom: 0;
+    font: 700 clamp(28px, 3.4vw, 39px)/1.16 "Manrope", sans-serif;
+    letter-spacing: -1.6px;
+}
+
+.approach-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+}
+
+.approach-card {
+    min-height: 180px;
+    padding: 22px;
+    border: 1px solid #e8ebe4;
+    border-radius: 9px;
+}
+
+.approach-number {
+    color: #70964b;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.approach-card h3 {
+    margin: 22px 0 8px;
+    font: 700 16px "Manrope", sans-serif;
+    letter-spacing: -0.3px;
+}
+
+.approach-card p {
+    margin: 0;
+    color: #7b837a;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.signup-page {
+    background:
+        radial-gradient(ellipse at 1% 25%, rgba(183, 239, 114, 0.16), transparent 27%),
+        var(--cream);
+}
+
+.signup-layout {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 57px 30px 75px;
+    display: grid;
+    grid-template-columns: minmax(0, 0.8fr) minmax(440px, 1fr);
+    align-items: start;
+    gap: 8%;
+}
+
+.signup-intro {
+    position: sticky;
+    top: 45px;
+    padding-top: 37px;
+}
+
+.signup-intro h1 {
+    font-size: clamp(45px, 5vw, 62px);
+    letter-spacing: -3px;
+}
+
+.signup-intro > p:not(.eyebrow) {
+    font-size: 13px;
+}
+
+.signup-callout {
+    max-width: 350px;
+    margin-top: 34px;
+    padding: 14px;
+    display: flex;
+    gap: 12px;
+    border: 1px solid rgba(40, 50, 39, 0.07);
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.7);
+}
+
+.signup-callout > span {
+    color: #6a9145;
+    font-size: 18px;
+}
+
+.signup-callout p {
+    margin: 0;
+    color: #7b837a;
+    font-size: 12px;
+    line-height: 1.65;
+}
+
+.signup-callout strong {
+    color: var(--ink);
+    font-size: 12px;
+}
+
+.signup-card {
+    padding: 29px 32px 24px;
+    border: 1px solid rgba(40, 50, 39, 0.07);
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 20px 60px rgba(49, 59, 43, 0.08);
+}
+
+.signup-card .card-heading h2 {
+    font-size: 21px;
+}
+
+.signup-card .card-description {
+    margin-bottom: 21px;
+    line-height: 1.5;
+}
+
+.signup-card .field {
+    margin-bottom: 12px;
+}
+
+.signup-card .form-row {
+    gap: 12px;
+}
+
+.signup-card .field input,
+.signup-card .field select {
+    height: 44px;
+}
+
+.signup-card .field input[readonly] {
+    background: #f7f8f5;
+    color: #7e887b;
+}
+
+.signup-card .unit-input {
+    position: relative;
+    display: flex;
+}
+
+.signup-card .unit-input input {
+    padding-right: 42px;
+}
+
+.signup-card .unit-input span {
+    position: absolute;
+    top: 13px;
+    right: 11px;
+    color: #8c958a;
+    font-size: 10px;
+    pointer-events: none;
+}
+
+.signup-card .unit-input select {
+    width: 65px;
+    margin-left: 6px;
+    padding: 0 6px;
+}
+
+.signup-card .unit-input:has(select) input {
+    padding-right: 8px;
+}
+
+.signup-card [hidden] {
+    display: none !important;
+}
+
+.signup-card .privacy-note {
+    line-height: 1.5;
+    font-size: 11px;
+}
+
+.dashboard-page {
+    background: #f8f9f6;
+}
+
+.dashboard-main {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 50px 32px 76px;
+}
+
+.dashboard-welcome {
+    margin-bottom: 49px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 25px;
+}
+
+.dashboard-welcome .eyebrow {
+    margin-bottom: 12px;
+}
+
+.dashboard-welcome h1 {
+    margin: 0 0 9px;
+    font: 800 clamp(36px, 4vw, 50px)/1.12 "Manrope", sans-serif;
+    letter-spacing: -2.2px;
+}
+
+.dashboard-welcome h1 span {
+    color: #70964b;
+}
+
+.dashboard-welcome > div:first-child > p:last-child {
+    margin: 0;
+    color: #737c73;
+    font-size: 12px;
+}
+
+.profile-summary {
+    min-width: 220px;
+    padding: 15px 18px;
+    display: grid;
+    gap: 5px;
+    border: 1px solid #e6e9e1;
+    border-radius: 8px;
+    background: #fff;
+}
+
+.summary-label {
+    color: #818a80;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.1px;
+}
+
+.profile-summary strong {
+    font: 700 14px "Manrope", sans-serif;
+}
+
+.profile-summary > span:last-child {
+    color: #778076;
+    font-size: 11px;
+    text-transform: capitalize;
+}
+
+.dashboard-section {
+    margin-top: 42px;
+}
+
+.section-heading {
+    margin-bottom: 21px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 22px;
+}
+
+.section-heading .eyebrow {
+    margin-bottom: 9px;
+}
+
+.section-heading h2 {
+    font-size: clamp(24px, 3vw, 32px);
+}
+
+.section-heading-copy {
+    max-width: 400px;
+    margin: 0;
+    color: #7b837a;
+    font-size: 12px;
+    line-height: 1.65;
+}
+
+.dashboard-tabs a {
+    padding: 8px 0;
+    border-bottom: 2px solid transparent;
+}
+
+.dashboard-tabs a[aria-selected="true"] {
+    border-bottom-color: #7aa34f;
+    color: #405b32;
+}
+
+.dashboard-tabs a:focus-visible {
+    outline: 2px solid #7aa34f;
+    outline-offset: 4px;
+}
+
+.bmi-layout {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 15px;
+}
+
+.bmi-result-card {
+    padding: 24px;
+    border: 1px solid #dfe8d5;
+    border-radius: 10px;
+    background: #edf4e5;
+}
+
+.bmi-result-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.bmi-result-value {
+    margin-top: 9px;
+    font: 800 49px/1 "Manrope", sans-serif;
+    letter-spacing: -2px;
+}
+
+.bmi-value-wrap {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+}
+
+.bmi-unit {
+    color: #788674;
+    font-size: 10px;
+}
+
+.bmi-category {
+    margin: 7px 0 0;
+    color: #526e3e;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.bmi-category.underweight {
+    color: #88643c;
+}
+
+.bmi-category.healthy {
+    color: #526e3e;
+}
+
+.bmi-category.overweight {
+    color: #96652d;
+}
+
+.bmi-category.obesity {
+    color: #9a5142;
+}
+
+.bmi-category.not-classified {
+    color: #65756a;
+}
+
+.bmi-spark {
+    width: 40px;
+    height: 40px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #fff;
+    color: #71964d;
+    font-size: 20px;
+}
+
+.bmi-result-note {
+    margin: 15px 0 17px;
+    color: #6e796a;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.bmi-reference {
+    margin: -5px 0 18px;
+    padding: 10px 11px;
+    border-left: 2px solid #9dbb7c;
+    background: rgba(255, 255, 255, 0.55);
+    color: #64705f;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.bmi-reference:empty {
+    display: none;
+}
+
+.bmi-formula {
+    margin: 12px 0 0;
+    padding: 11px 12px;
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.65);
+    color: #53634b;
+    font-size: 12px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.bmi-inputs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.bmi-form .field {
+    margin-bottom: 12px;
+}
+
+.bmi-form .field input {
+    background: rgba(255, 255, 255, 0.8);
+}
+
+.bmi-context {
+    padding: 23px;
+    border: 1px solid #e6e9e1;
+    border-radius: 10px;
+    background: #fff;
+}
+
+.bmi-context h3 {
+    margin: 0 0 8px;
+    font: 700 16px "Manrope", sans-serif;
+}
+
+.bmi-context > p {
+    margin: 0 0 12px;
+    color: #7b837a;
+    font-size: 12px;
+    line-height: 1.55;
+}
+
+.range-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.range-list li {
+    padding: 8px 0;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    border-bottom: 1px solid #eef0eb;
+    color: #818a80;
+    font-size: 10px;
+}
+
+.range-list li strong {
+    color: #4e594d;
+    font-weight: 600;
+    text-align: right;
+}
+
+.bmi-context .context-footnote {
+    margin: 12px 0 0;
+    color: #8a9289;
+    font-size: 10px;
+}
+
+.food-section {
+    padding: 31px;
+    border: 1px solid #e8ebe4;
+    border-radius: 11px;
+    background: #fff;
+}
+
+.food-section .section-heading {
+    margin-bottom: 18px;
+}
+
+.nutrition-basics {
+    margin-bottom: 14px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 13px;
+}
+
+.nutrition-principles {
+    padding: 18px;
+    border: 1px solid #e8ebe4;
+    border-radius: 8px;
+}
+
+.nutrition-principles .eyebrow {
+    margin-bottom: 8px;
+    font-size: 8px;
+}
+
+.nutrition-principles h3,
+.macro-heading h3,
+.balanced-plate h3 {
+    margin: 0 0 8px;
+    font: 700 15px "Manrope", sans-serif;
+}
+
+.nutrition-principles > p:last-child {
+    margin: 0;
+    color: #778076;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.macro-panel {
+    margin-bottom: 14px;
+    padding: 19px;
+    border: 1px solid #e8ebe4;
+    border-radius: 8px;
+}
+
+.macro-heading {
+    margin-bottom: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 16px;
+}
+
+.macro-heading .eyebrow {
+    margin-bottom: 7px;
+    font-size: 8px;
+}
+
+.macro-heading h3 {
+    margin-bottom: 0;
+}
+
+.macro-heading > p {
+    max-width: 380px;
+    margin: 0;
+    color: #7b837a;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.macro-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.macro-card {
+    padding: 13px;
+    border-radius: 6px;
+    background: #f8f9f6;
+}
+
+.macro-card span {
+    display: block;
+    color: #788078;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.7px;
+}
+
+.macro-card strong {
+    display: block;
+    margin-top: 6px;
+    color: #526e3e;
+    font: 800 21px "Manrope", sans-serif;
+}
+
+.macro-card p {
+    margin: 2px 0 0;
+    color: #838b81;
+    font-size: 10px;
+}
+
+.macro-caveat {
+    margin: 12px 0 0;
+    color: #858d84;
+    font-size: 10px;
+    line-height: 1.6;
+}
+
+.meal-calculator {
+    margin-bottom: 14px;
+    padding: 19px;
+    border: 1px solid #e8ebe4;
+    border-radius: 8px;
+    background: #fcfdfb;
+}
+
+.meal-calculator .macro-heading {
+    margin-bottom: 14px;
+}
+
+.food-form {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 140px auto;
+    align-items: end;
+    gap: 12px;
+}
+
+.food-form .field {
+    margin-bottom: 0;
+}
+
+.food-form .field input {
+    height: 40px;
+}
+
+.food-form .secondary-button {
+    min-height: 40px;
+    white-space: nowrap;
+}
+
+.meal-items {
+    margin: 12px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.meal-items:empty {
+    display: none;
+}
+
+.meal-items li {
+    padding: 8px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    border-bottom: 1px solid #eef0eb;
+    color: #667060;
+    font-size: 11px;
+}
+
+.text-button {
+    padding: 5px 7px;
+    border: 0;
+    background: transparent;
+    color: #5b773f;
+    cursor: pointer;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.text-button:hover {
+    color: #344a27;
+    text-decoration: underline;
+}
+
+.meal-totals {
+    margin-top: 14px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 8px;
+}
+
+.meal-totals > div {
+    padding: 10px;
+    border-radius: 6px;
+    background: #f0f4eb;
+}
+
+.meal-totals span,
+.meal-totals strong {
+    display: block;
+}
+
+.meal-totals span {
+    color: #7e887b;
+    font-size: 10px;
+}
+
+.meal-totals strong {
+    margin-top: 4px;
+    color: #4e663c;
+    font: 700 12px "Manrope", sans-serif;
+}
+
+.meal-footer {
+    margin-top: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.meal-footer p {
+    margin: 0;
+    color: #858d84;
+    font-size: 10px;
+    line-height: 1.55;
+}
+
+.balanced-plate {
+    margin-bottom: 14px;
+    padding: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    border-radius: 8px;
+    background: #f2f6ec;
+}
+
+.balanced-plate .eyebrow {
+    margin-bottom: 7px;
+    font-size: 8px;
+}
+
+.balanced-plate h3 {
+    margin: 0;
+}
+
+.plate-parts {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+}
+
+.plate-parts p {
+    margin: 0;
+    padding-left: 9px;
+    border-left: 2px solid #9dbb7c;
+    color: #6f796c;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.plate-parts strong {
+    color: #4b633b;
+}
+
+.food-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 13px;
+}
+
+.food-card {
+    padding: 15px;
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+    border-radius: 7px;
+    background: #f8f9f6;
+}
+
+.food-icon {
+    width: 28px;
+    height: 28px;
+    display: grid;
+    place-items: center;
+    flex: 0 0 auto;
+    border-radius: 50%;
+    background: #e9f1df;
+    color: #698c47;
+    font-size: 8px;
+    font-weight: 700;
+}
+
+.food-card h3 {
+    margin: 2px 0 6px;
+    font: 700 14px "Manrope", sans-serif;
+}
+
+.food-card p {
+    margin: 0;
+    color: #7b837a;
+    font-size: 11px;
+    line-height: 1.65;
+}
+
+.nutrition-note,
+.exercise-note {
+    margin: 15px 0 0;
+    color: #858d84;
+    font-size: 10px;
+    line-height: 1.65;
+}
+
+.exercise-section {
+    margin-top: 55px;
+}
+
+.schedule-pill {
+    padding: 9px 12px;
+    border: 1px solid #e1e6da;
+    border-radius: 20px;
+    background: #fff;
+    color: #60734f;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.exercise-intro {
+    max-width: 700px;
+    margin: -7px 0 17px;
+    color: #7b837a;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.exercise-duration-guidance {
+    margin: -4px 0 16px;
+    color: #778076;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.exercise-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.exercise-card {
+    padding: 18px;
+    border: 1px solid #e6e9e1;
+    border-radius: 8px;
+    background: #fff;
+}
+
+.exercise-card-top {
+    margin-bottom: 13px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.exercise-number {
+    width: 25px;
+    height: 25px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #edf4e5;
+    color: #57733e;
+    font-size: 9px;
+    font-weight: 700;
+}
+
+.exercise-card h3 {
+    margin: 0 0 7px;
+    font: 700 14px "Manrope", sans-serif;
+}
+
+.exercise-card p {
+    margin: 0;
+    color: #7b837a;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.exercise-card p.exercise-benefit {
+    margin-top: 10px;
+    padding-top: 9px;
+    border-top: 1px solid #edf0e9;
+    color: #657b53;
+    font-size: 11px;
+}
+
+.footer-reset {
+    color: #66745f;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+@media (max-width: 900px) {
+    .welcome-hero {
+        padding: 70px 7%;
+    }
+
+    .approach-section {
+        padding-right: 7%;
+        padding-left: 7%;
+    }
+
+    .signup-layout {
+        grid-template-columns: 1fr minmax(400px, 1.1fr);
+        gap: 5%;
+    }
+
+    .food-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 700px) {
+    .site-header {
+        height: 68px;
+        padding-right: 22px;
+        padding-left: 22px;
+    }
+
+    .welcome-hero {
+        grid-template-columns: 1fr;
+        gap: 34px;
+        padding: 55px 22px 58px;
+    }
+
+    .welcome-visual {
+        min-height: 310px;
+    }
+
+    .approach-section {
+        padding: 58px 22px 65px;
+    }
+
+    .approach-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .approach-card {
+        min-height: 0;
+    }
+
+    .approach-card h3 {
+        margin-top: 13px;
+    }
+
+    .signup-layout {
+        max-width: 540px;
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 40px 20px 58px;
+    }
+
+    .signup-intro {
+        position: static;
+        padding-top: 5px;
+    }
+
+    .signup-intro h1 {
+        font-size: 46px;
+    }
+
+    .signup-callout {
+        display: none;
+    }
+
+    .signup-card {
+        padding: 25px 22px 21px;
+    }
+
+    .dashboard-main {
+        padding: 43px 22px 65px;
+    }
+
+    .dashboard-welcome {
+        align-items: flex-start;
+        flex-direction: column;
+        margin-bottom: 35px;
+    }
+
+    .profile-summary {
+        width: 100%;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 9px;
+    }
+
+    .bmi-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .food-section {
+        padding: 22px 17px;
+    }
+
+    .food-grid,
+    .exercise-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .nutrition-basics {
+        grid-template-columns: 1fr;
+    }
+
+    .macro-heading,
+    .balanced-plate {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .plate-parts {
+        width: 100%;
+    }
+
+    .exercise-card {
+        min-height: 0;
+    }
+
+    .dashboard-page .site-nav {
+        gap: 15px;
+        font-size: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .site-header {
+        height: 66px;
+        padding-right: 12px;
+        padding-left: 12px;
+    }
+
+    .welcome-copy h1 {
+        font-size: 52px;
+    }
+
+    .welcome-actions {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .signup-card .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .bmi-inputs {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .food-form {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .food-form .secondary-button {
+        width: 100%;
+    }
+
+    .meal-totals {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .meal-footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .dashboard-page .site-header {
+        height: 66px;
+        padding: 0 12px;
+        gap: 7px;
+    }
+
+    .dashboard-page .brand {
+        gap: 6px;
+        font-size: 15px;
+    }
+
+    .dashboard-page .brand-mark {
+        width: 25px;
+        height: 25px;
+    }
+
+    .dashboard-page .dashboard-tabs {
+        flex: 1;
+        justify-content: center;
+        gap: 8px;
+        font-size: 9px;
+    }
+
+    .dashboard-page .dashboard-tabs a:first-child {
+        display: inline;
+    }
+
+    .dashboard-page .header-cta {
+        padding: 7px 8px;
+        font-size: 9px;
+    }
+
+    .schedule-pill {
+        align-self: flex-start;
+    }
+}

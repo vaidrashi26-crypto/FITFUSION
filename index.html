@@ -1,55 +1,81 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FITNESS</title>
+    <meta name="theme-color" content="#f5f6f1">
+    <meta name="description" content="FitFusion helps you explore fitness goals, everyday movement, and healthy habits at your own pace.">
+    <title>FitFusion — Find your pace</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/pages.css">
 </head>
-<link href="https://fonts.googleapis.com/css2?family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap"
-    rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
-
-<body>
-    <header class="header">
-        <!--Left box for logo-->
-        <div class="left">
-            <img src="IMG/richardsdrawings-strong-8481378_1920 LOGO.jpg" alt="Logo">
-            <div> FITNESS </div>
-        </div>
-        <!--Centre box for navigation-->
-        <div class="centre">
-            <ul class="navbar">
-                <li><a href="#">HOME</a></li>
-                <li><a href="#">ABOUT US</a></li>
-                <li><a href="#">FITNESS SERVICES</a></li>
-                <li><a href="#">CONTACT US </a></li>
-            </ul>
-        </div>
-        <!--Right box for buttons-->
-        <div class="right">
-            <button class="btn"> JOIN NOW </button>
-            <button class="btn"> LEARN MORE </button>
-        </div>
+<body class="landing-page">
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="FitFusion home">
+            <span class="brand-mark" aria-hidden="true">F</span>
+            <span>fitfusion<span class="brand-period">.</span></span>
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="#about">About</a>
+            <a href="#approach">Our approach</a>
+        </nav>
+        <a class="header-cta" href="signup.html">Log in / Sign up <span aria-hidden="true">↗</span></a>
     </header>
-    <div class="container">
-        <h1> Join the finnest known gym in DELHI</h1>
-        <form action="backend.php">
-            <div class="form-group">
-                <input type="text" name="" placeholder="Enter your Name">
-            </div>
-            <div class="form-group">
-                <input type="number" name="" placeholder="Enter your Age">
-            </div>
-            <div class="form-group">
-                <input type="text" name="" placeholder="Enter your Gender">
-            </div>
-            <div class="form-group">
-                <input type="email" name="" placeholder="Enter your Email">
-            </div>
-            <button class="btn"> Submit</button>
-        </form>
-    </div>
-</body>
 
+    <main>
+        <section class="welcome-hero" id="about">
+            <div class="welcome-copy">
+                <p class="eyebrow"><span class="eyebrow-dot"></span> YOUR JOURNEY, YOUR PACE</p>
+                <h1>Make room<br>for <span>feeling good.</span></h1>
+                <p class="welcome-intro">FitFusion makes it easier to get moving. Set a fitness goal, explore simple exercise ideas, and build healthy habits that work for your everyday life.</p>
+                <div class="welcome-actions">
+                    <a class="primary-link" href="signup.html">Create your profile <span aria-hidden="true">→</span></a>
+                    <a class="secondary-link" href="#approach">Explore FitFusion</a>
+                </div>
+                <p class="demo-caption">A friendly fitness demo. No password or real account required.</p>
+            </div>
+            <div class="welcome-visual" aria-label="FitFusion helps you build a steady movement habit">
+                <div class="visual-orbit orbit-one"></div>
+                <div class="visual-orbit orbit-two"></div>
+                <div class="visual-core"><span aria-hidden="true">✳</span></div>
+                <div class="visual-note note-top"><span class="note-icon">↗</span><span>Start where<br>you are</span></div>
+                <div class="visual-note note-bottom"><span class="note-dot"></span><span>Small steps add up</span></div>
+                <span class="visual-word">MOVE<br>YOUR WAY</span>
+            </div>
+        </section>
+
+        <section class="approach-section" id="approach">
+            <div class="section-intro">
+                <p class="eyebrow">A LITTLE MORE YOU, A LITTLE MORE ACTIVE</p>
+                <h2>Fitness guidance<br>without the pressure.</h2>
+            </div>
+            <div class="approach-grid">
+                <article class="approach-card">
+                    <span class="approach-number">01</span>
+                    <h3>Start with your goals</h3>
+                    <p>Share a few basics and what you want to work toward. Your profile helps shape the ideas you’ll see.</p>
+                </article>
+                <article class="approach-card">
+                    <span class="approach-number">02</span>
+                    <h3>Understand your numbers</h3>
+                    <p>Explore a BMI estimate with context and practical, general wellbeing guidance—not a diagnosis.</p>
+                </article>
+                <article class="approach-card">
+                    <span class="approach-number">03</span>
+                    <h3>Find movement you like</h3>
+                    <p>Browse approachable morning or evening exercise suggestions that connect with your fitness goal.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">F</span><span>fitfusion<span class="brand-period">.</span></span></a>
+        <p>Find your pace. Keep your progress.</p>
+        <span>© 2026 FitFusion</span>
+    </footer>
+</body>
 </html>
