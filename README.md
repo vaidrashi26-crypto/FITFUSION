@@ -1,16 +1,17 @@
 💪 FITFUSION | Transform Your Fitness Journey
-
 🏋️ Train Better • Live Healthier • Stay Motivated
 
 FITFUSION is a modern, responsive, and user-friendly fitness website designed to inspire individuals to embrace a healthier lifestyle.
 The project focuses on making fitness information accessible through an engaging interface, workout-related content, and healthy living resources.
+
 
 🌟 Project Overview:
 
 FITFUSION aims to provide an interactive digital fitness experience that encourages users to stay active, explore workout routines, and develop healthy lifestyle habits.
 The website emphasizes simplicity, responsiveness, and an engaging user experience.
 
-✨ Key Features:
+
+✨Key Features:
 
 🏋️ Workout Routines: Explore fitness-focused workout content.
 
@@ -24,6 +25,7 @@ The website emphasizes simplicity, responsiveness, and an engaging user experien
 
 ⚡ Smooth Navigation: Simple and accessible website navigation.
 
+
 🛠️ Tech Stack:
 
 Technology 	Purpose
@@ -31,6 +33,7 @@ Technology 	Purpose
 HTML5	      Website structure
 
 CSS3	      Styling and responsive layouts
+
 
 🚀 Getting Started:
 
@@ -44,6 +47,7 @@ cd FITFUSION
 * Open it in your browser.
 * Explore the FITFUSION website.
   
+  
 🎯 Project Objectives:
 
 * Build a responsive and visually appealing fitness website.
@@ -51,6 +55,7 @@ cd FITFUSION
 * Create an intuitive and accessible user experience.
 * Encourage fitness awareness and healthy living.
 * Practice designing and organizing a real-world web project.
+  
   
 🔮 Future Enhancements:
 
@@ -70,6 +75,7 @@ The following features may be added in future versions:
 
 ✅ Dark mode support
 
+
 📂 Repository:
 
 🔗 GitHub Repository:
@@ -77,6 +83,7 @@ https://github.com/vaidrashi26-crypto/FITFUSION
 
 👩‍💻 Author : RASHI
 GitHub: @vaidrashi26-crypto
+
 
 ⭐ Support:
 
